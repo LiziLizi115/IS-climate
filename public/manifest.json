@@ -1,0 +1,8 @@
+{
+  "short_name": "IS Klimati",
+  "name": "IS Klimati HVAC Services",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#232426",
+  "background_color": "#ffffff"
+}
